@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#80FFFFFF">
+
+        <TextView
+            android:id="@+id/tvJudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kumpulan Doa Harian"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingTop="24dp"
+            android:paddingBottom="8dp"
+            android:textColor="#000000" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:padding="16dp">
+
+            <!-- MENU 1 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/makanan" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Doa Sebelum Makan"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- MENU 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu2"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/gambardoapuasa" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Doa Niat Puasa"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- MENU 3 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu3"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/gambarberkendara" />
+                <TextView
+                    android:text="Doa Sebelum Berkendara"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- MENU 4 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu4"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/gambardoapuasa" />
+                <TextView
+                    android:text="Doa Buka Puasa"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- MENU 5 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu5"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/mandi" />
+                <TextView
+                    android:text="Doa Masuk Kamar Mandi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+            <!-- MENU 6 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu6"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/gambarsholat" />
+                <TextView
+                    android:text="Doa Niat Sholat Dzuhur"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+            <!-- MENU 7 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu7"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/gambarsholat" />
+                <TextView
+                    android:text="Doa Niat Sholat Ashar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+            <!-- MENU 8 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu8"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/gambarsholat" />
+                <TextView
+                    android:text="Doa Niat Sholat Maghrib"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+            <!-- MENU 9 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu9"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/gambarsholat" />
+                <TextView
+                    android:text="Doa Niat Sholat Isya"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+            <!-- MENU 10 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu10"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/gambarsholat" />
+                <TextView
+                    android:text="Doa Niat Sholat Subuh"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- MENU 11 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu11"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/gambarmandi" />
+            <TextView
+                android:text="Doa Mandi Wajib"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- MENU 12 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_margin="16dp"
+                android:gravity="center"
+                android:onClick="openMenu12"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/tidur" />
+                <TextView
+                    android:text="Doa Sebelum Tidur"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>
